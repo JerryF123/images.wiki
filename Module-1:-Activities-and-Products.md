@@ -1,5 +1,5 @@
 Welcome to the images wiki!
-I've never used GitHub before so in order to expedite the homework, I'm using MS Word and will create .PDFs and paste them in here.  
+I've never used GitHub before.  In order to get the homework done this week, and not be so worried about learning and navigating GitHub, I decided to expedite the process for now.  I'm using MS Word and will create .PDFs and paste them in here.  
 
 [Module 1 Reading 1 Guided Questions.pdf](https://github.com/user-attachments/files/29183181/Module.1.Reading.1.Guided.Questions.pdf)
 
