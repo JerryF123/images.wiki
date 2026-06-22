@@ -10,3 +10,5 @@ I've never used GitHub before.  In order to get the homework done this week, and
 [Module 1 Reading 2 Key Terms.pdf](https://github.com/user-attachments/files/29188401/Module.1.Reading.2.Key.Terms.pdf)
 
 [Module 1 Annotation Table.pdf](https://github.com/user-attachments/files/29190948/Module.1.Annotation.Table.pdf)
+
+[Module 1 Reflection Journal.pdf](https://github.com/user-attachments/files/29191010/Module.1.Reflection.Journal.pdf)
