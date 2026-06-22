@@ -5,3 +5,7 @@ I've never used GitHub before.  In order to get the homework done this week, and
 
 [Module 1 Key Terms.pdf](https://github.com/user-attachments/files/29183209/Module.1.Key.Terms.pdf)
 
+[Module 1 Reading 2 Guided Questions.pdf](https://github.com/user-attachments/files/29188390/Module.1.Reading.2.Guided.Questions.pdf)
+
+[Module 1 Reading 2 Key Terms.pdf](https://github.com/user-attachments/files/29188401/Module.1.Reading.2.Key.Terms.pdf)
+
