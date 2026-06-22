@@ -12,3 +12,5 @@ I've never used GitHub before.  In order to get the homework done this week, and
 [Annotation Table.pdf](https://github.com/user-attachments/files/29219608/Annotation.Table.pdf)
 
 [Module 1 Reflection Journal.pdf](https://github.com/user-attachments/files/29191010/Module.1.Reflection.Journal.pdf)
+
+[Module 1 Structured LLM Exploration - Five Prompt Protocol.pdf](https://github.com/user-attachments/files/29225137/Module.1.Structured.LLM.Exploration.-.Five.Prompt.Protocol.pdf)
