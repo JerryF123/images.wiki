@@ -15,3 +15,4 @@ I've never used GitHub before.  In order to get the homework done this week, and
 
 [Module 1 Structured LLM Exploration - Five Prompt Protocol.pdf](https://github.com/user-attachments/files/29225137/Module.1.Structured.LLM.Exploration.-.Five.Prompt.Protocol.pdf)
 
+[Module 1 Self Assessment Rubric.pdf](https://github.com/user-attachments/files/29226834/Module.1.Self.Assessment.Rubric.pdf)
