@@ -2,3 +2,6 @@ readme Hello!  This is where my work and notes are stored for Module 2: Generati
 
 [M2 Reading 1 - Chain of Thought Annotation & Key Terms.pdf](https://github.com/user-attachments/files/29443217/M2.Reading.1.-.Chain.of.Thought.Annotation.Key.Terms.pdf)
 
+[M2 Reading 2 - Hallucinations Annotations & Key Terms.pdf](https://github.com/user-attachments/files/29443260/M2.Reading.2.-.Hallucinations.Annotations.Key.Terms.pdf)
+
+
