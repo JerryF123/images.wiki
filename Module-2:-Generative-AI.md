@@ -4,4 +4,6 @@ readme Hello!  This is where my work and notes are stored for Module 2: Generati
 
 [M2 Reading 2 - Hallucinations Annotations & Key Terms.pdf](https://github.com/user-attachments/files/29443260/M2.Reading.2.-.Hallucinations.Annotations.Key.Terms.pdf)
 
+[M2.Task1.Structured Tool Comparison. 5 Task Protocol.pdf](https://github.com/user-attachments/files/29443268/M2.Task1.Structured.Tool.Comparison.5.Task.Protocol.pdf)
+
 
