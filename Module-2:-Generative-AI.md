@@ -8,3 +8,4 @@ readme Hello!  This is where my work and notes are stored for Module 2: Generati
 
 [M2 Task 2 - Prompt Engineering Lab.pdf](https://github.com/user-attachments/files/29443294/M2.Task.2.-.Prompt.Engineering.Lab.pdf)
 
+[M2 Task 3  Hallucination Detection Audit.pdf](https://github.com/user-attachments/files/29443397/M2.Task.3.Hallucination.Detection.Audit.pdf)
