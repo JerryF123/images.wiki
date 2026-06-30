@@ -12,3 +12,4 @@ readme Hello!  This is where my work and notes are stored for Module 2: Generati
 
 [M2 Task 4  AI Tool Landscape Annotation.pdf](https://github.com/user-attachments/files/29478985/M2.Task.4.AI.Tool.Landscape.Annotation.pdf)
 
+[M2 - Self Assessment Rubric.pdf](https://github.com/user-attachments/files/29513703/M2.-.Self.Assessment.Rubric.pdf)
