@@ -6,3 +6,5 @@ readme Module 3 Activities and Projects
 
 [M3.Task 1 Professional Workflow Audit.pdf](https://github.com/user-attachments/files/29679493/M3.Task.1.Professional.Workflow.Audit.pdf)
 
+[M3.Task 2 - AI Assisted Task Completion with Full Doc.pdf](https://github.com/user-attachments/files/29679500/M3.Task.2.-.AI.Assisted.Task.Completion.with.Full.Doc.pdf)
+
