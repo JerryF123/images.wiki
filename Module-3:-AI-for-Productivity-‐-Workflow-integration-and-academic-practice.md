@@ -8,3 +8,5 @@ readme Module 3 Activities and Projects
 
 [M3.Task 2 - AI Assisted Task Completion with Full Doc.pdf](https://github.com/user-attachments/files/29679500/M3.Task.2.-.AI.Assisted.Task.Completion.with.Full.Doc.pdf)
 
+[M3.Task3 - Academic Integrity Scenario Analysis.pdf](https://github.com/user-attachments/files/29680406/M3.Task3.-.Academic.Integrity.Scenario.Analysis.pdf)
+
