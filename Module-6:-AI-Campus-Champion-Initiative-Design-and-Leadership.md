@@ -1,1 +1,1 @@
-Readme
+Readme Module 6 Activities and Files
