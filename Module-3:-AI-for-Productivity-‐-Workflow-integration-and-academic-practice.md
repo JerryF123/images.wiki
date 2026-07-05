@@ -1,3 +1,8 @@
 readme Module 3 Activities and Projects
 
 [M3.R1 - Guided Reading Questions & Key Terms.pdf](https://github.com/user-attachments/files/29679421/M3.R1.-.Guided.Reading.Questions.Key.Terms.pdf)
+
+[M3.R2 - Guided Reading Questions & Key Terms.pdf](https://github.com/user-attachments/files/29679469/M3.R2.-.Guided.Reading.Questions.Key.Terms.pdf)
+
+[M3.Task 1 Professional Workflow Audit.pdf](https://github.com/user-attachments/files/29679493/M3.Task.1.Professional.Workflow.Audit.pdf)
+
