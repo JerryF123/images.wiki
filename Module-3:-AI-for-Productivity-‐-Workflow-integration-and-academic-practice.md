@@ -10,3 +10,4 @@ readme Module 3 Activities and Projects
 
 [M3.Task3 - Academic Integrity Scenario Analysis.pdf](https://github.com/user-attachments/files/29680406/M3.Task3.-.Academic.Integrity.Scenario.Analysis.pdf)
 
+[M3.Task 4 - Personal AI Workflow.pdf](https://github.com/user-attachments/files/29680875/M3.Task.4.-.Personal.AI.Workflow.pdf)
