@@ -6,3 +6,4 @@ readme Module 4 Activities and Files
 
 [M4.Task1.TwoLandmarkBiasCases.pdf](https://github.com/user-attachments/files/29943517/M4.Task1.TwoLandmarkBiasCases.pdf)
 
+[M4.T2.Personal Bias Audit-10 Prompt Protocol.pdf](https://github.com/user-attachments/files/29943536/M4.T2.Personal.Bias.Audit-10.Prompt.Protocol.pdf)
