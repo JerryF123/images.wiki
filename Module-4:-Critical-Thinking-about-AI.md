@@ -11,3 +11,5 @@ readme Module 4 Activities and Files
 [M4.T3.Critical Annotation.Stochastic Parrot.xlsx](https://github.com/user-attachments/files/29989238/M4.T3.Critical.Annotation.Stochastic.Parrot.xlsx)
 
 [M4.T4.Fairness Framework.Analyze Prior AI Output.pdf](https://github.com/user-attachments/files/29993475/M4.T4.Fairness.Framework.Analyze.Prior.AI.Output.pdf)
+
+[M4.Self-Assessment Rubric.pdf](https://github.com/user-attachments/files/29993700/M4.Self-Assessment.Rubric.pdf)
