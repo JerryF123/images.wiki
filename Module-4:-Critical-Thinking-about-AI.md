@@ -9,3 +9,5 @@ readme Module 4 Activities and Files
 [M4.T2.Personal Bias Audit-10 Prompt Protocol.pdf](https://github.com/user-attachments/files/29943536/M4.T2.Personal.Bias.Audit-10.Prompt.Protocol.pdf)
 
 [M4.T3.Critical Annotation.Stochastic Parrot.xlsx](https://github.com/user-attachments/files/29989238/M4.T3.Critical.Annotation.Stochastic.Parrot.xlsx)
+
+[M4.T4.Fairness Framework.Analyze Prior AI Output.pdf](https://github.com/user-attachments/files/29993475/M4.T4.Fairness.Framework.Analyze.Prior.AI.Output.pdf)
