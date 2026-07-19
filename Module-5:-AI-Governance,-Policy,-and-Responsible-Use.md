@@ -6,3 +6,4 @@ readme Module 5 Activities and Files
 
 [M5.T1.Comparative Policy Analysis-3 peer institutions.pdf](https://github.com/user-attachments/files/30158564/M5.T1.Comparative.Policy.Analysis-3.peer.institutions.pdf)
 
+[M5.T2.Regulatory Framework Principle Application.pdf](https://github.com/user-attachments/files/30166253/M5.T2.Regulatory.Framework.Principle.Application.pdf)
