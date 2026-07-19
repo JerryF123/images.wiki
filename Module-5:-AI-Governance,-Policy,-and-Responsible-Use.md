@@ -4,4 +4,5 @@ readme Module 5 Activities and Files
 
 [M5.R2.Guided Reading&KeyTerms.Unesco.pdf](https://github.com/user-attachments/files/30158490/M5.R2.Guided.Reading.KeyTerms.Unesco.pdf)
 
+[M5.T1.Comparative Policy Analysis-3 peer institutions.pdf](https://github.com/user-attachments/files/30158564/M5.T1.Comparative.Policy.Analysis-3.peer.institutions.pdf)
 
