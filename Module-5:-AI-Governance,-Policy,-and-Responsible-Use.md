@@ -10,6 +10,6 @@ readme Module 5 Activities and Files
 
 [M5.T3 AI Policy Position Paper.pdf](https://github.com/user-attachments/files/30167399/M5.T3.AI.Policy.Position.Paper.pdf)
 
-[M5.T4 Acceptable Use Guideline Draft.pdf](https://github.com/user-attachments/files/30171265/M5.T4.Acceptable.Use.Guideline.Draft.pdf)
+[M5.T4 Acceptable Use Guideline Draft.pdf](https://github.com/user-attachments/files/30172895/M5.T4.Acceptable.Use.Guideline.Draft.pdf)
 
 [M5.Self Assessment Rubric.pdf](https://github.com/user-attachments/files/30171285/M5.Self.Assessment.Rubric.pdf)
