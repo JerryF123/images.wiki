@@ -4,3 +4,4 @@ Readme Module 6 Activities and Files
 
 [M6.R2.Blooms Taxonomy.pdf](https://github.com/user-attachments/files/30248049/M6.R2.Blooms.Taxonomy.pdf)
 
+[M6.T1 AI Adoption Initiative Design Canvas.pdf](https://github.com/user-attachments/files/30380190/M6.T1.AI.Adoption.Initiative.Design.Canvas.pdf)
