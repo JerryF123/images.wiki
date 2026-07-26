@@ -6,3 +6,5 @@ Readme Module 6 Activities and Files
 
 [M6.T1 AI Adoption Initiative Design Canvas.pdf](https://github.com/user-attachments/files/30380259/M6.T1.AI.Adoption.Initiative.Design.Canvas.pdf)
 
+[M6.T2.Stakeholder Communication.pdf](https://github.com/user-attachments/files/30381658/M6.T2.Stakeholder.Communication.pdf)
+
