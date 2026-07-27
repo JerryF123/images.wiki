@@ -8,6 +8,6 @@ Readme Module 6 Activities and Files
 
 [M6.T2.Stakeholder Communication.pdf](https://github.com/user-attachments/files/30381658/M6.T2.Stakeholder.Communication.pdf)
 
-readme PLACEHOLDER FOR M6.T3.Peer Initiative Review
+[M6.Peer Initiative Review.Randi Weinstein.pdf](https://github.com/user-attachments/files/30398742/M6.Peer.Initiative.Review.Randi.Weinstein.pdf)
 
 [M6.T4 .90 Day AI Campus Champion Action Plan & Concept Map Revision.pdf](https://github.com/user-attachments/files/30397111/M6.T4.90.Day.AI.Campus.Champion.Action.Plan.Concept.Map.Revision.pdf)
