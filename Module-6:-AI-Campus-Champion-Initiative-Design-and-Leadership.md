@@ -10,3 +10,4 @@ Readme Module 6 Activities and Files
 
 readme PLACEHOLDER FOR M6.T3.Peer Initiative Review
 
+[M6.T4 .90 Day AI Campus Champion Action Plan & Concept Map Revision.pdf](https://github.com/user-attachments/files/30397111/M6.T4.90.Day.AI.Campus.Champion.Action.Plan.Concept.Map.Revision.pdf)
