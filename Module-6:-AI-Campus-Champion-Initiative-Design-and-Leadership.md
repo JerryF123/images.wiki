@@ -8,3 +8,5 @@ Readme Module 6 Activities and Files
 
 [M6.T2.Stakeholder Communication.pdf](https://github.com/user-attachments/files/30381658/M6.T2.Stakeholder.Communication.pdf)
 
+readme PLACEHOLDER FOR M6.T3.Peer Initiative Review
+
